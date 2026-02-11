@@ -1,0 +1,30 @@
+h1 {
+  font-family: serif;
+  text-align: center;
+}
+.IMG1 {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+footer {
+  background-color: grey;
+}
+fieldset {
+  border: 2px solid tomato;
+  border-radius: 20px;
+  background-color: rgb(64, 255, 0);
+}
+#clear {
+  background-color: rgba(0, 76, 164, 0.824);
+  color: aliceblue;
+}
+#Send {
+  background-color: rgba(0, 76, 164, 0.824);
+  color: aliceblue;
+}
+body {
+  background-color: bisque;
+}
